@@ -1,0 +1,36 @@
+.create-note-button {
+  display: inline-flex;
+  flex: 0 0 auto;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 40px;
+  padding: 0 14px;
+  border: 1px solid #28735f;
+  border-radius: 5px;
+  color: #fff;
+  background: #28735f;
+  font: inherit;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.create-note-button:hover {
+  border-color: #205e4d;
+  background: #205e4d;
+}
+
+.create-note-button:focus-visible {
+  outline: 2px solid #28735f;
+  outline-offset: 3px;
+}
+
+.create-note-button svg {
+  width: 17px;
+  height: 17px;
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-width: 2;
+}

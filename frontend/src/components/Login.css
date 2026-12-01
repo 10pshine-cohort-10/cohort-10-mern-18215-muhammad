@@ -1,0 +1,141 @@
+.login-page {
+  display: grid;
+  min-height: 100vh;
+  padding: 24px;
+  box-sizing: border-box;
+  place-items: center;
+  background: #f4f7f5;
+}
+
+.login-card {
+  width: min(100%, 420px);
+  padding: 32px;
+  box-sizing: border-box;
+  border: 1px solid #e7e9e8;
+  border-radius: 8px;
+  background: #fff;
+  box-shadow: 0 12px 32px rgb(25 37 33 / 8%);
+}
+
+.login-card__brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: #263b37;
+  font-size: 16px;
+  font-weight: 650;
+  text-decoration: none;
+}
+
+.login-card__brand-mark {
+  display: grid;
+  width: 30px;
+  height: 30px;
+  place-items: center;
+  border-radius: 6px;
+  color: #fff;
+  background: #28735f;
+  font-size: 15px;
+}
+
+.login-card__title {
+  margin: 28px 0 22px;
+  color: #263b37;
+  font-size: 24px;
+  font-weight: 600;
+  letter-spacing: 0;
+}
+
+.login-form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.login-form__field {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  color: #394440;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.login-form__field input {
+  width: 100%;
+  min-height: 42px;
+  padding: 9px 11px;
+  box-sizing: border-box;
+  border: 1px solid #dfe5e1;
+  border-radius: 5px;
+  color: #303638;
+  background: #fff;
+  font: inherit;
+  font-size: 14px;
+}
+
+.login-form__field input:focus {
+  border-color: #28735f;
+  outline: 2px solid rgb(40 115 95 / 14%);
+}
+
+.login-form__submit {
+  min-height: 42px;
+  margin-top: 2px;
+  border: 1px solid #28735f;
+  border-radius: 5px;
+  color: #fff;
+  background: #28735f;
+  font: inherit;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.login-form__submit:hover {
+  border-color: #205e4d;
+  background: #205e4d;
+}
+
+.login-form__submit:focus-visible,
+.login-card__switch a:focus-visible {
+  outline: 2px solid #28735f;
+  outline-offset: 3px;
+}
+
+.login-card__switch {
+  margin-top: 22px;
+  color: #74807b;
+  font-size: 14px;
+  text-align: center;
+}
+
+.login-card__switch a {
+  color: #28735f;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.login-card__switch a:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 480px) {
+  .login-page {
+    padding: 16px;
+  }
+
+  .login-card {
+    padding: 24px;
+  }
+}
+
+@media (max-width: 360px) {
+  .login-page {
+    padding: 12px;
+  }
+
+  .login-card {
+    padding: 20px;
+  }
+}

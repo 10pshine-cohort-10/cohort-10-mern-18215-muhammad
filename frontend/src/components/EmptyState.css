@@ -1,0 +1,28 @@
+.empty-state {
+  display: grid;
+  min-width: 0;
+  min-height: 180px;
+  align-content: center;
+  justify-items: center;
+  gap: 8px;
+  padding: 24px;
+  border: 1px dashed #dfe5e1;
+  border-radius: 6px;
+  color: #59615f;
+  text-align: center;
+}
+
+.empty-state__title {
+  margin: 0;
+  color: #263b37;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.empty-state__message {
+  max-width: 100%;
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
