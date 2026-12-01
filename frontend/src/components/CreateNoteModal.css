@@ -1,0 +1,126 @@
+.create-note-modal__backdrop {
+  position: fixed;
+  z-index: 10;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  padding: 20px;
+  box-sizing: border-box;
+  background: rgb(25 37 33 / 42%);
+}
+
+.create-note-modal {
+  width: min(100%, 480px);
+  max-height: min(90vh, 680px);
+  overflow-y: auto;
+  padding: 24px;
+  box-sizing: border-box;
+  border: 1px solid #e7e9e8;
+  border-radius: 6px;
+  background: #fff;
+  box-shadow: 0 16px 48px rgb(25 37 33 / 18%);
+  text-align: left;
+}
+
+.create-note-modal__title {
+  margin: 0 0 22px;
+  color: #263b37;
+  font-size: 21px;
+  font-weight: 600;
+  line-height: 1.3;
+}
+
+.create-note-modal__form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.create-note-modal__field {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  color: #394440;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.create-note-modal__field input {
+  width: 100%;
+  padding: 10px 11px;
+  box-sizing: border-box;
+  border: 1px solid #dfe5e1;
+  border-radius: 5px;
+  color: #303638;
+  background: #fff;
+  font: inherit;
+  font-size: 14px;
+  font-weight: 400;
+}
+
+.create-note-modal__field input:focus {
+  border-color: #28735f;
+  outline: 2px solid rgb(40 115 95 / 14%);
+}
+
+.create-note-modal__actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  padding-top: 2px;
+}
+
+.create-note-modal__actions button {
+  min-height: 38px;
+  padding: 0 14px;
+  border: 1px solid transparent;
+  border-radius: 5px;
+  font: inherit;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.create-note-modal__actions button:focus-visible {
+  outline: 2px solid #28735f;
+  outline-offset: 2px;
+}
+
+.create-note-modal__cancel {
+  border-color: #dfe5e1 !important;
+  color: #48534e;
+  background: #fff;
+}
+
+.create-note-modal__cancel:hover {
+  background: #f5f7f6;
+}
+
+.create-note-modal__save {
+  color: #fff;
+  background: #28735f;
+}
+
+.create-note-modal__save:hover {
+  background: #205e4d;
+}
+
+@media (max-width: 480px) {
+  .create-note-modal {
+    padding: 20px;
+  }
+}
+
+@media (max-width: 360px) {
+  .create-note-modal__backdrop {
+    padding: 12px;
+  }
+
+  .create-note-modal {
+    padding: 16px;
+  }
+
+  .create-note-modal__actions {
+    flex-wrap: wrap;
+  }
+}

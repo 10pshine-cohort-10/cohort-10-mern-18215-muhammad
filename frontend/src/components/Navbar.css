@@ -1,0 +1,138 @@
+.notes-navbar {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(160px, 360px) auto;
+  align-items: center;
+  gap: 24px;
+  min-height: 76px;
+  padding: 14px 28px;
+  box-sizing: border-box;
+  color: #303638;
+  background: #fff;
+  border-bottom: 1px solid #e7e9e8;
+  text-align: left;
+}
+
+@media (max-width: 900px) and (min-width: 721px) {
+  .notes-navbar {
+    grid-template-columns: minmax(0, 1fr) minmax(140px, 240px) auto;
+    gap: 14px;
+    padding-right: 20px;
+    padding-left: 20px;
+  }
+}
+
+.notes-navbar__title {
+  margin: 0;
+  color: #263b37;
+  font-size: 22px;
+  font-weight: 600;
+  line-height: 1.25;
+}
+
+.notes-navbar__search {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  min-width: 0;
+  height: 40px;
+  padding: 0 12px;
+  box-sizing: border-box;
+  border: 1px solid #e2e7e4;
+  border-radius: 5px;
+  color: #74807b;
+  background: #fff;
+}
+
+.notes-navbar__search svg {
+  width: 18px;
+  height: 18px;
+  flex: 0 0 18px;
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-width: 1.7;
+}
+
+.notes-navbar__search input {
+  width: 100%;
+  min-width: 0;
+  padding: 0;
+  border: 0;
+  outline: 0;
+  color: #303638;
+  background: transparent;
+  font: inherit;
+  font-size: 14px;
+}
+
+.notes-navbar__search input::placeholder {
+  color: #89918e;
+}
+
+.notes-navbar__search:focus-within {
+  border-color: #28735f;
+  box-shadow: 0 0 0 2px rgb(40 115 95 / 12%);
+}
+
+.notes-navbar__profile {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  white-space: nowrap;
+}
+
+.notes-navbar__avatar {
+  display: grid;
+  width: 36px;
+  height: 36px;
+  flex: 0 0 36px;
+  place-items: center;
+  border-radius: 50%;
+  color: #24644f;
+  background: #eaf3ef;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.notes-navbar__name {
+  max-width: 180px;
+  overflow: hidden;
+  color: #3d4743;
+  font-size: 14px;
+  font-weight: 500;
+  text-overflow: ellipsis;
+}
+
+@media (max-width: 720px) {
+  .notes-navbar {
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: 12px;
+    min-height: 0;
+    padding: 14px 16px;
+  }
+
+  .notes-navbar__title {
+    font-size: 20px;
+  }
+
+  .notes-navbar__search {
+    grid-column: 1 / -1;
+    grid-row: 2;
+  }
+
+  .notes-navbar__profile {
+    min-width: 0;
+  }
+
+  .notes-navbar__name {
+    max-width: 28vw;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+}
+
+@media (max-width: 360px) {
+  .notes-navbar__name {
+    display: none;
+  }
+}
